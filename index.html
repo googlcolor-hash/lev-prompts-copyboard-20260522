@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LEV Prompt Copyboard — Rebuilt</title>
+  <style>
+    :root {
+      --bg: #f7f4ed;
+      --ink: #1d1b16;
+      --accent: #0f766e;
+      --card: #fffdf7;
+      --line: #d9d2bf;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Segoe UI', Tahoma, sans-serif; color: var(--ink); background: radial-gradient(circle at 20% 0%, #fff7df, var(--bg)); }
+    .wrap { max-width: 1360px; margin: 0 auto; padding: 20px; }
+    .hero { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .meta { font-size: 14px; opacity: .8; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    button { border: 0; border-radius: 10px; background: var(--accent); color: #fff; padding: 10px 14px; cursor: pointer; }
+    button:hover { filter: brightness(1.05); }
+    .section { margin-top: 18px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+    .frames-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px; }
+    .frame-card { border: 1px solid var(--line); border-radius: 12px; padding: 10px; background: #fff; }
+    .frame-card img { width: 100%; border-radius: 8px; border: 1px solid #ddd; margin: 8px 0; }
+    .frame-head { font-weight: 700; color: #0b3b3f; }
+    .prompt { white-space: pre-wrap; margin: 8px 0; padding: 10px; background: #f8faf9; border-radius: 8px; border: 1px solid #e4ecea; font-size: 14px; overflow-wrap: anywhere; word-break: break-word; }
+    .meta { overflow-wrap: anywhere; word-break: break-word; }
+    .page-block { margin-bottom: 18px; }
+    .page-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; }
+    .page-grid img { width: 100%; border-radius: 10px; border: 1px solid #ddd; }
+    @media (max-width: 900px) { .page-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>LEV Prompt Copyboard — пересборка из PDF</h1>
+      <div class="meta">Источник: C:\Users\Admin\Downloads\Telegram Desktop\LEV Prompt Copyboard.pdf · Сгенерировано: 2026-05-22 11:24:32</div>
+      <div class="actions">
+        <button data-copy="all-prompts">Копировать весь текст</button>
+        <button data-copy="test-phrase">Копировать тест-фразу ИИ</button>
+      </div>
+      <pre class="prompt" id="test-phrase">Искусственный интеллект — это большое количество данных.</pre>
+      <pre class="prompt" id="all-prompts">LEV Prompt Copyboard
+Один файл для всех актуальных промптов. Обновляем здесь, копируем в 1 клик. Базовое правило: каждый ролик = 8 секунд (Veo).
+Скопировать всё
+Сохранить черновик в браузере
+Загрузить черновик
+Раскадровка · 6 кадров (статичная камера, один план)
+Кадр 1 · Центр, старт. Жест: мягкое раскрытие правой
+ладони. Текст: «Здравствуйте. Мы забываем, какие
+смыслы заложены в словах.»
+Кадр 2 · Шаг влево. Жест: акцент правым
+указательным пальцем вверх на «ясности ума».
+Кадр 3 · Пауза/вопрос, возврат к центру. Жест:
+приглашающий, компактный.
+Кадр 4 · Шаг вправо. Жест: объясняющий у груди,
+Кадр 5 · Возврат влево. Жест: двухтактный смысловой
+Кадр 6 · Финал в центре. Жест: минимальный,
+start · центр
+шаг влево
+пауза / вопрос
+шаг вправо
+возврат влево
+финал · центр
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+1/8
+
+взгляд в зал.
+акцент.
+фиксация после «До встречи!».
+Движение: только влево-вправо. Камера locked-off, без pan/tilt/dolly/zoom. План одинаковый во всех 6 клипах.
+ТЗ актеру · простая версия
+Клип
+Текст
+Движение
+Руки / жест
+Взгляд
+1
+«Здравствуйте. Мы забываем, какие
+смыслы заложены в словах.»
+Стоять в центре.
+Небольшой перенос веса,
+без проходки.
+Правая ладонь мягко раскрывается от корпуса,
+потом возвращается спокойно.
+Все время в зал.
+2
+«А между тем слово “здравствуй” — это
+пожелание здоровья тела, чистоты речи
+и ясности ума.»
+Идти влево по сцене. Не
+вперед и не назад.
+На «здравствуй» правая рука к груди. На
+«ясности ума» поднять правый указательный
+палец вверх, коротко и спокойно.
+Голова и глаза в зал,
+даже если плечи чуть
+повернуты по шагу.
+3
+«Неправда ли? С этим намерением,
+друзья, позвольте открыть цикл “Чтения
+со смыслом”.»
+Вернуться ближе к центру.
+Сделать короткую паузу на
+вопросе.
+После паузы правой ладонью пригласить зал,
+жест маленький, без театрального размаха.
+В зал.
+4
+«Здесь, в центре искусств Москва, я буду
+зачитывать свои рассказы и делиться
+воспоминаниями.»
+Идти вправо по сцене,
+темп спокойный.
+Правая рука объясняет у груди. На «делиться
+воспоминаниями» можно подключить вторую
+руку, но компактно.
+В зал, без ухода взглядом
+в сторону шага.
+5
+«Мы будем говорить о главном — о
+совести, о сострадании и поиске
+красоты.»
+Возврат влево, не
+торопиться.
+Два спокойных смысловых акцента руками:
+«совести» и «сострадании». На «красоты» руки
+опустить.
+В зал.
+6
+«До встречи!»
+Остановиться в центре.
+Минимальный завершающий жест правой
+рукой, затем руки спокойно вниз.
+В зал до конца паузы.
+Общее правило: камера статичная, актер работает в одном дальнем плане. Движение только влево-вправо по сцене. Плечи могут естественно разворачиваться,
+но лицо и внимание всегда остаются в зал.
+BASE PROMPT (общий шаблон)
+Редактируйте при необходимости, потом копируйте блоки ниже.
+Копировать
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+2/8
+
+Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no dolly, no zoom, 4K 
+(3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. Framing plan is constant across all clips: same 
+medium full-body shot size and same camera distance. The character is centered, occupying no more than 40% of the frame. Keep the 
+outer 12% of the frame clean: no visual noise, no light spill, no distracting motion. The ground plane is matte black and barely 
+visible only in the center; it fades to black toward the edges. No ground reflection. Lighting: a controlled key light with subtle 
+fill; optional rim reflections only on the character. A subtle cold rim reflection may outline the character, but light is never 
+visible in the air and must not brighten the background. Lighting color sources: Front Right #522e2e, Top Left #e5e7eb. No 
+volumetric lighting, no haze, no beams, no bloom, no glow. Light must never be visible on the background; it affects only the 
+character and the immediate nearby area
+Motion pacing is smooth and natural
+Camera/optics: clean
+sharp
+no chromatic aberration
+CLIP 1 (0-8s)
+Вход и старт речи.
+Копировать
+
+Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no 
+dolly, no zoom, 4K (3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. 
+Framing plan is constant across all clips: same medium full-body shot size and same camera distance. The 
+character is centered, occupying no more than 40% of the frame. Keep the outer 12% of the frame clean: no 
+visual noise, no light spill, no distracting motion. The ground plane is matte black and barely visible 
+only in the center; it fades to black toward the edges. No ground reflection. Lighting: a controlled key 
+light with subtle fill; optional rim reflections only on the character. A subtle cold rim reflection may 
+outline the character, but light is never visible in the air and must not brighten the background. 
+Lighting color sources: Front Right #522e2e, Top Left #e5e7eb. No volumetric lighting, no haze, no beams, 
+no bloom, no glow. Light must never be visible on the background; it affects only the character and the 
+immediate nearby area. Scene/location: dark theatrical stage, deep black background. Motion pacing is 
+smooth and natural. Camera/optics: clean, sharp, no chromatic aberration. Rendering style: photorealistic. 
+Visual style: live action cinematic. Subtle atmospheric micro-particles are used sparingly and remain 
+strictly inside the safe zone; keep at least 12% border clean. Particles never touch or cross frame edges. 
+Timing: The character is already in frame, delivers the line, and remains in place with minimal movement. 
+Single continuous 8-second clip, no cuts, no jumps. Character description: elderly Lev Nikolayevich
+CLIP 2 (8-16s)
+Смещение влево + акцент «ясности ума».
+Копировать
+start keyframe
+правая ладонь
+мягко раскрыта
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+3/8
+
+Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no 
+dolly, no zoom, 4K (3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. 
+Framing plan is constant across all clips: same medium full-body shot size and same camera distance. The 
+character occupies no more than 40% of the frame and gradually shifts to screen-left by 8-12% frame width 
+(stronger parallax). Keep the outer 12% of the frame clean: no visual noise, no light spill, no 
+distracting motion. The ground plane is matte black and barely visible only in the center; it fades to 
+black toward the edges. No ground reflection. Lighting: a controlled key light with subtle fill; optional 
+rim reflections only on the character. A subtle cold rim reflection may outline the character, but light 
+is never visible in the air and must not brighten the background. Lighting color sources: Front Right 
+#522e2e, Top Left #e5e7eb. No volumetric lighting, no haze, no beams, no bloom, no glow. Scene/location: 
+dark theatrical stage, deep black background. Motion pacing is smooth and natural. Camera/optics: clean, 
+sharp, no chromatic aberration. Rendering style: photorealistic. Visual style: live action cinematic. 
+Subtle atmospheric micro-particles are used sparingly and remain strictly inside the safe zone; keep at 
+least 12% border clean. Particles never touch or cross frame edges. Timing: Single continuous 8-second 
+clip, no cuts, no jumps. Character description: elderly Lev Nikolayevich Tolstoy look-alike, long white 
+beard, high forehead, calm eyes. Emotion/state: neutral-calm. Pose: step to screen-left; weight transfers
+CLIP 3 (16-24s)
+Пауза-вопрос и переход к анонсу.
+Копировать
+start keyframe
+указательный
+палец вверх
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+4/8
+
+Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no 
+dolly, no zoom, 4K (3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. 
+Framing plan is constant across all clips: same medium full-body shot size and same camera distance. The 
+character occupies no more than 40% of the frame and moves from left position toward center by about 6-8% 
+frame width. Keep outer 12% of frame clean; matte black ground only visible near center; no reflections. 
+Controlled key + subtle fill only on character; no haze, beams, bloom, glow, or background light spill. 
+Lighting sources: Front Right #522e2e, Top Left #e5e7eb. Scene/location: dark theatrical stage, deep black 
+background. Camera/optics clean and sharp, no chromatic aberration. Photorealistic live action cinematic 
+style. Subtle micro-particles only inside safe zone. Timing: single continuous 8-second clip, no cuts. 
+Character: elderly Lev Tolstoy look-alike. Emotion/state: calm and thoughtful. Pose: near-center return, 
+compact posture, slight pause after rhetorical question. Movement/gestures: on &quot;Неправда ли?&quot; brief pause 
+and tiny nod; then open-palm invitational right-hand gesture on &quot;друзья, позвольте открыть цикл&quot;; left 
+hand supports near belt. Dialogue (do not split within this clip): &quot;Неправда ли? С этим намерением, 
+друзья, позвольте открыть цикл «Чтения со смыслом».&quot; Voice parameters: Type: старец, Emotion: спокойная, 
+Style: conversational, Pace: slow, Pitch: low, Accent/language: русский. Camera: on. No on-screen text or 
+titles. No voiceover narration.
+CLIP 4 (24-32s)
+Смещение вправо, спокойный рассказ.
+Копировать
+start keyframe
+короткая пауза +
+приглашающий
+жест
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+5/8
+
+Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no 
+dolly, no zoom, 4K (3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. 
+Framing plan is constant across all clips: same medium full-body shot size and same camera distance. 
+Character occupies no more than 40% of frame and shifts toward screen-right by about 8-10% frame width. 
+Keep 12% frame border clean and dark; matte black ground with center visibility only; no reflection. 
+Controlled key + subtle fill only on character; light never appears in air or background. Front Right 
+#522e2e, Top Left #e5e7eb. No volumetric effects, haze, beams, bloom, glow. Scene/location: dark 
+theatrical stage, deep black background. Motion smooth and natural. Camera/optics clean and sharp. 
+Photorealistic live action cinematic style. Timing: single continuous 8-second clip, no cuts. Character: 
+elderly Lev Tolstoy look-alike. Emotion/state: neutral-calm. Pose: side-step to screen-right with weight 
+on right leg, feet near one line, shoulders rotated 15-20 degrees right, head and eyes still toward 
+audience/camera. Movement/gestures: compact explanatory right-hand gesture near chest on &quot;зачитывать свои 
+рассказы&quot;, soft two-hand balancing motion on &quot;делиться воспоминаниями&quot;. Dialogue (do not split within this 
+clip): &quot;Здесь, в центре искусств Москва, я буду зачитывать свои рассказы и делиться воспоминаниями.&quot; Voice 
+parameters: Type: старец, Emotion: спокойная, Style: conversational, Pace: slow, Pitch: low, 
+Accent/language: русский. Camera: on. No on-screen text or titles. No voiceover narration.
+CLIP 5 (32-40s)
+Смысловой блок, возврат влево.
+Копировать
+start keyframe
+шаг вправо, жест
+у груди
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+6/8
+
+Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no 
+dolly, no zoom, 4K (3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. 
+Framing plan is constant across all clips: same medium full-body shot size and same camera distance. 
+Character occupies up to 40% frame and transitions from right position back toward screen-left by about 8-
+10% frame width. Keep clean 12% frame border; no edge particles; black matte ground center only; no 
+reflections. Lighting strictly on character: controlled key + subtle fill, optional cold rim only on 
+silhouette. Front Right #522e2e, Top Left #e5e7eb. No background brightening, haze, beams, bloom, glow. 
+Scene/location: dark theatrical stage, deep black background. Motion pacing smooth. Camera/optics clean 
+sharp. Photorealistic live action cinematic. Timing: single continuous 8-second clip, no cuts. Character: 
+elderly Lev Tolstoy look-alike. Emotion/state: thoughtful and steady. Pose: deliberate step toward screen-
+left, shoulders 15 degrees left, head and gaze remain in audience/camera direction. Movement/gestures: on 
+&quot;о главном&quot; slight right-hand emphasis; on &quot;о совести, о сострадании&quot; compact two-beat hand motion; on 
+&quot;поиске красоты&quot; hands settle. Dialogue (do not split within this clip): &quot;Мы будем говорить о главном — о 
+совести, о сострадании и поиске красоты.&quot; Voice parameters: Type: старец, Emotion: спокойная, Style: 
+conversational, Pace: slow, Pitch: low, Accent/language: русский. Camera: on. No on-screen text or titles. 
+No voiceover narration.
+CLIP 6 (40-48s)
+Финал: «До встречи!» + пауза.
+Копировать
+start keyframe
+двухтактный
+смысловой жест
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+7/8
+
+Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no dolly, 
+no zoom, 4K (3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. Framing plan 
+is constant across all clips: same medium full-body shot size and same camera distance. Character returns to 
+near-center and occupies no more than 40% of frame. Keep clean 12% outer frame border, no distractions. 
+Matte black ground visible only in center; no reflections. Lighting remains controlled and stable: key + 
+subtle fill on character only, optional cold rim reflection; no air-visible light, no background 
+brightening, no haze/beams/bloom/glow. Sources: Front Right #522e2e, Top Left #e5e7eb. Scene/location: dark 
+theatrical stage, deep black background. Motion smooth and minimal. Camera/optics clean and sharp. 
+Photorealistic live action cinematic style. Timing: single continuous 8-second clip, no cuts. Character: 
+elderly Lev Tolstoy look-alike. Emotion/state: calm closure. Pose: neutral frontal stance, balanced weight, 
+still posture. Movement/gestures: small final nod and minimal right-hand release gesture on &quot;До встречи!&quot;, 
+then hold still in silence to end of clip. Dialogue (do not split within this clip): &quot;До встречи!&quot; Voice 
+parameters: Type: старец, Emotion: спокойная, Style: conversational, Pace: slow, Pitch: low, 
+Accent/language: русский. Camera: on. No on-screen text or titles. No voiceover narration.
+Совет: обновляем только этот файл, чтобы всегда брать самый свежий вариант из одного места.
+start keyframe
+финальный
+кивок, фиксация
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+8/8</pre>
+    </section>
+
+    <section class="section">
+      <h2>Кадрики рядом с промтами</h2>
+      <div class="frames-grid">
+            <article class="frame-card">
+              <div class="frame-head">Кадр 1</div>
+              <img src="frames/frame_01.png" alt="Кадр 1" loading="lazy">
+              <pre class="prompt" id="frame-1">Центр, старт. Жест: мягкое раскрытие правой
+ладони. Текст: «Здравствуйте. Мы забываем, какие
+смыслы заложены в словах.»</pre>
+              <button class="copy-btn" data-copy="frame-1">Копировать текст кадра</button>
+            </article>
+            
+            <article class="frame-card">
+              <div class="frame-head">Кадр 2</div>
+              <img src="frames/frame_02.png" alt="Кадр 2" loading="lazy">
+              <pre class="prompt" id="frame-2">Шаг влево. Жест: акцент правым
+указательным пальцем вверх на «ясности ума».</pre>
+              <button class="copy-btn" data-copy="frame-2">Копировать текст кадра</button>
+            </article>
+            
+            <article class="frame-card">
+              <div class="frame-head">Кадр 3</div>
+              <img src="frames/frame_03.png" alt="Кадр 3" loading="lazy">
+              <pre class="prompt" id="frame-3">Пауза/вопрос, возврат к центру. Жест:
+приглашающий, компактный.</pre>
+              <button class="copy-btn" data-copy="frame-3">Копировать текст кадра</button>
+            </article>
+            
+            <article class="frame-card">
+              <div class="frame-head">Кадр 4</div>
+              <img src="frames/frame_04.png" alt="Кадр 4" loading="lazy">
+              <pre class="prompt" id="frame-4">Шаг вправо. Жест: объясняющий у груди,</pre>
+              <button class="copy-btn" data-copy="frame-4">Копировать текст кадра</button>
+            </article>
+            
+            <article class="frame-card">
+              <div class="frame-head">Кадр 5</div>
+              <img src="frames/frame_05.png" alt="Кадр 5" loading="lazy">
+              <pre class="prompt" id="frame-5">Возврат влево. Жест: двухтактный смысловой</pre>
+              <button class="copy-btn" data-copy="frame-5">Копировать текст кадра</button>
+            </article>
+            
+            <article class="frame-card">
+              <div class="frame-head">Кадр 6</div>
+              <img src="frames/frame_06.png" alt="Кадр 6" loading="lazy">
+              <pre class="prompt" id="frame-6">Финал в центре. Жест: минимальный,
+start · центр
+шаг влево
+пауза / вопрос
+шаг вправо
+возврат влево
+финал · центр
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+1/8
+
+взгляд в зал.
+акцент.
+фиксация после «До встречи!».
+Движение: только влево-вправо. Камера locked-off, без pan/tilt/dolly/zoom. План одинаковый во всех 6 клипах.</pre>
+              <button class="copy-btn" data-copy="frame-6">Копировать текст кадра</button>
+            </article>
+            </div>
+    </section>
+
+    <section class="section">
+      <h2>Полный разбор по страницам</h2>
+      
+            <section class="page-block">
+              <h3>Страница 1</h3>
+              <div class="page-grid">
+                <img src="pages/page_01.png" alt="Страница 1" loading="lazy">
+                <div>
+                  <pre class="prompt" id="page-1">LEV Prompt Copyboard
+Один файл для всех актуальных промптов. Обновляем здесь, копируем в 1 клик. Базовое правило: каждый ролик = 8 секунд (Veo).
+Скопировать всё
+Сохранить черновик в браузере
+Загрузить черновик
+Раскадровка · 6 кадров (статичная камера, один план)
+Кадр 1 · Центр, старт. Жест: мягкое раскрытие правой
+ладони. Текст: «Здравствуйте. Мы забываем, какие
+смыслы заложены в словах.»
+Кадр 2 · Шаг влево. Жест: акцент правым
+указательным пальцем вверх на «ясности ума».
+Кадр 3 · Пауза/вопрос, возврат к центру. Жест:
+приглашающий, компактный.
+Кадр 4 · Шаг вправо. Жест: объясняющий у груди,
+Кадр 5 · Возврат влево. Жест: двухтактный смысловой
+Кадр 6 · Финал в центре. Жест: минимальный,
+start · центр
+шаг влево
+пауза / вопрос
+шаг вправо
+возврат влево
+финал · центр
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+1/8</pre>
+                  <button class="copy-btn" data-copy="page-1">Копировать текст страницы</button>
+                </div>
+              </div>
+            </section>
+            
+            <section class="page-block">
+              <h3>Страница 2</h3>
+              <div class="page-grid">
+                <img src="pages/page_02.png" alt="Страница 2" loading="lazy">
+                <div>
+                  <pre class="prompt" id="page-2">взгляд в зал.
+акцент.
+фиксация после «До встречи!».
+Движение: только влево-вправо. Камера locked-off, без pan/tilt/dolly/zoom. План одинаковый во всех 6 клипах.
+ТЗ актеру · простая версия
+Клип
+Текст
+Движение
+Руки / жест
+Взгляд
+1
+«Здравствуйте. Мы забываем, какие
+смыслы заложены в словах.»
+Стоять в центре.
+Небольшой перенос веса,
+без проходки.
+Правая ладонь мягко раскрывается от корпуса,
+потом возвращается спокойно.
+Все время в зал.
+2
+«А между тем слово “здравствуй” — это
+пожелание здоровья тела, чистоты речи
+и ясности ума.»
+Идти влево по сцене. Не
+вперед и не назад.
+На «здравствуй» правая рука к груди. На
+«ясности ума» поднять правый указательный
+палец вверх, коротко и спокойно.
+Голова и глаза в зал,
+даже если плечи чуть
+повернуты по шагу.
+3
+«Неправда ли? С этим намерением,
+друзья, позвольте открыть цикл “Чтения
+со смыслом”.»
+Вернуться ближе к центру.
+Сделать короткую паузу на
+вопросе.
+После паузы правой ладонью пригласить зал,
+жест маленький, без театрального размаха.
+В зал.
+4
+«Здесь, в центре искусств Москва, я буду
+зачитывать свои рассказы и делиться
+воспоминаниями.»
+Идти вправо по сцене,
+темп спокойный.
+Правая рука объясняет у груди. На «делиться
+воспоминаниями» можно подключить вторую
+руку, но компактно.
+В зал, без ухода взглядом
+в сторону шага.
+5
+«Мы будем говорить о главном — о
+совести, о сострадании и поиске
+красоты.»
+Возврат влево, не
+торопиться.
+Два спокойных смысловых акцента руками:
+«совести» и «сострадании». На «красоты» руки
+опустить.
+В зал.
+6
+«До встречи!»
+Остановиться в центре.
+Минимальный завершающий жест правой
+рукой, затем руки спокойно вниз.
+В зал до конца паузы.
+Общее правило: камера статичная, актер работает в одном дальнем плане. Движение только влево-вправо по сцене. Плечи могут естественно разворачиваться,
+но лицо и внимание всегда остаются в зал.
+BASE PROMPT (общий шаблон)
+Редактируйте при необходимости, потом копируйте блоки ниже.
+Копировать
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+2/8</pre>
+                  <button class="copy-btn" data-copy="page-2">Копировать текст страницы</button>
+                </div>
+              </div>
+            </section>
+            
+            <section class="page-block">
+              <h3>Страница 3</h3>
+              <div class="page-grid">
+                <img src="pages/page_03.png" alt="Страница 3" loading="lazy">
+                <div>
+                  <pre class="prompt" id="page-3">Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no dolly, no zoom, 4K 
+(3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. Framing plan is constant across all clips: same 
+medium full-body shot size and same camera distance. The character is centered, occupying no more than 40% of the frame. Keep the 
+outer 12% of the frame clean: no visual noise, no light spill, no distracting motion. The ground plane is matte black and barely 
+visible only in the center; it fades to black toward the edges. No ground reflection. Lighting: a controlled key light with subtle 
+fill; optional rim reflections only on the character. A subtle cold rim reflection may outline the character, but light is never 
+visible in the air and must not brighten the background. Lighting color sources: Front Right #522e2e, Top Left #e5e7eb. No 
+volumetric lighting, no haze, no beams, no bloom, no glow. Light must never be visible on the background; it affects only the 
+character and the immediate nearby area
+Motion pacing is smooth and natural
+Camera/optics: clean
+sharp
+no chromatic aberration
+CLIP 1 (0-8s)
+Вход и старт речи.
+Копировать
+
+Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no 
+dolly, no zoom, 4K (3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. 
+Framing plan is constant across all clips: same medium full-body shot size and same camera distance. The 
+character is centered, occupying no more than 40% of the frame. Keep the outer 12% of the frame clean: no 
+visual noise, no light spill, no distracting motion. The ground plane is matte black and barely visible 
+only in the center; it fades to black toward the edges. No ground reflection. Lighting: a controlled key 
+light with subtle fill; optional rim reflections only on the character. A subtle cold rim reflection may 
+outline the character, but light is never visible in the air and must not brighten the background. 
+Lighting color sources: Front Right #522e2e, Top Left #e5e7eb. No volumetric lighting, no haze, no beams, 
+no bloom, no glow. Light must never be visible on the background; it affects only the character and the 
+immediate nearby area. Scene/location: dark theatrical stage, deep black background. Motion pacing is 
+smooth and natural. Camera/optics: clean, sharp, no chromatic aberration. Rendering style: photorealistic. 
+Visual style: live action cinematic. Subtle atmospheric micro-particles are used sparingly and remain 
+strictly inside the safe zone; keep at least 12% border clean. Particles never touch or cross frame edges. 
+Timing: The character is already in frame, delivers the line, and remains in place with minimal movement. 
+Single continuous 8-second clip, no cuts, no jumps. Character description: elderly Lev Nikolayevich
+CLIP 2 (8-16s)
+Смещение влево + акцент «ясности ума».
+Копировать
+start keyframe
+правая ладонь
+мягко раскрыта
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+3/8</pre>
+                  <button class="copy-btn" data-copy="page-3">Копировать текст страницы</button>
+                </div>
+              </div>
+            </section>
+            
+            <section class="page-block">
+              <h3>Страница 4</h3>
+              <div class="page-grid">
+                <img src="pages/page_04.png" alt="Страница 4" loading="lazy">
+                <div>
+                  <pre class="prompt" id="page-4">Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no 
+dolly, no zoom, 4K (3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. 
+Framing plan is constant across all clips: same medium full-body shot size and same camera distance. The 
+character occupies no more than 40% of the frame and gradually shifts to screen-left by 8-12% frame width 
+(stronger parallax). Keep the outer 12% of the frame clean: no visual noise, no light spill, no 
+distracting motion. The ground plane is matte black and barely visible only in the center; it fades to 
+black toward the edges. No ground reflection. Lighting: a controlled key light with subtle fill; optional 
+rim reflections only on the character. A subtle cold rim reflection may outline the character, but light 
+is never visible in the air and must not brighten the background. Lighting color sources: Front Right 
+#522e2e, Top Left #e5e7eb. No volumetric lighting, no haze, no beams, no bloom, no glow. Scene/location: 
+dark theatrical stage, deep black background. Motion pacing is smooth and natural. Camera/optics: clean, 
+sharp, no chromatic aberration. Rendering style: photorealistic. Visual style: live action cinematic. 
+Subtle atmospheric micro-particles are used sparingly and remain strictly inside the safe zone; keep at 
+least 12% border clean. Particles never touch or cross frame edges. Timing: Single continuous 8-second 
+clip, no cuts, no jumps. Character description: elderly Lev Nikolayevich Tolstoy look-alike, long white 
+beard, high forehead, calm eyes. Emotion/state: neutral-calm. Pose: step to screen-left; weight transfers
+CLIP 3 (16-24s)
+Пауза-вопрос и переход к анонсу.
+Копировать
+start keyframe
+указательный
+палец вверх
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+4/8</pre>
+                  <button class="copy-btn" data-copy="page-4">Копировать текст страницы</button>
+                </div>
+              </div>
+            </section>
+            
+            <section class="page-block">
+              <h3>Страница 5</h3>
+              <div class="page-grid">
+                <img src="pages/page_05.png" alt="Страница 5" loading="lazy">
+                <div>
+                  <pre class="prompt" id="page-5">Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no 
+dolly, no zoom, 4K (3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. 
+Framing plan is constant across all clips: same medium full-body shot size and same camera distance. The 
+character occupies no more than 40% of the frame and moves from left position toward center by about 6-8% 
+frame width. Keep outer 12% of frame clean; matte black ground only visible near center; no reflections. 
+Controlled key + subtle fill only on character; no haze, beams, bloom, glow, or background light spill. 
+Lighting sources: Front Right #522e2e, Top Left #e5e7eb. Scene/location: dark theatrical stage, deep black 
+background. Camera/optics clean and sharp, no chromatic aberration. Photorealistic live action cinematic 
+style. Subtle micro-particles only inside safe zone. Timing: single continuous 8-second clip, no cuts. 
+Character: elderly Lev Tolstoy look-alike. Emotion/state: calm and thoughtful. Pose: near-center return, 
+compact posture, slight pause after rhetorical question. Movement/gestures: on &quot;Неправда ли?&quot; brief pause 
+and tiny nod; then open-palm invitational right-hand gesture on &quot;друзья, позвольте открыть цикл&quot;; left 
+hand supports near belt. Dialogue (do not split within this clip): &quot;Неправда ли? С этим намерением, 
+друзья, позвольте открыть цикл «Чтения со смыслом».&quot; Voice parameters: Type: старец, Emotion: спокойная, 
+Style: conversational, Pace: slow, Pitch: low, Accent/language: русский. Camera: on. No on-screen text or 
+titles. No voiceover narration.
+CLIP 4 (24-32s)
+Смещение вправо, спокойный рассказ.
+Копировать
+start keyframe
+короткая пауза +
+приглашающий
+жест
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+5/8</pre>
+                  <button class="copy-btn" data-copy="page-5">Копировать текст страницы</button>
+                </div>
+              </div>
+            </section>
+            
+            <section class="page-block">
+              <h3>Страница 6</h3>
+              <div class="page-grid">
+                <img src="pages/page_06.png" alt="Страница 6" loading="lazy">
+                <div>
+                  <pre class="prompt" id="page-6">Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no 
+dolly, no zoom, 4K (3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. 
+Framing plan is constant across all clips: same medium full-body shot size and same camera distance. 
+Character occupies no more than 40% of frame and shifts toward screen-right by about 8-10% frame width. 
+Keep 12% frame border clean and dark; matte black ground with center visibility only; no reflection. 
+Controlled key + subtle fill only on character; light never appears in air or background. Front Right 
+#522e2e, Top Left #e5e7eb. No volumetric effects, haze, beams, bloom, glow. Scene/location: dark 
+theatrical stage, deep black background. Motion smooth and natural. Camera/optics clean and sharp. 
+Photorealistic live action cinematic style. Timing: single continuous 8-second clip, no cuts. Character: 
+elderly Lev Tolstoy look-alike. Emotion/state: neutral-calm. Pose: side-step to screen-right with weight 
+on right leg, feet near one line, shoulders rotated 15-20 degrees right, head and eyes still toward 
+audience/camera. Movement/gestures: compact explanatory right-hand gesture near chest on &quot;зачитывать свои 
+рассказы&quot;, soft two-hand balancing motion on &quot;делиться воспоминаниями&quot;. Dialogue (do not split within this 
+clip): &quot;Здесь, в центре искусств Москва, я буду зачитывать свои рассказы и делиться воспоминаниями.&quot; Voice 
+parameters: Type: старец, Emotion: спокойная, Style: conversational, Pace: slow, Pitch: low, 
+Accent/language: русский. Camera: on. No on-screen text or titles. No voiceover narration.
+CLIP 5 (32-40s)
+Смысловой блок, возврат влево.
+Копировать
+start keyframe
+шаг вправо, жест
+у груди
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+6/8</pre>
+                  <button class="copy-btn" data-copy="page-6">Копировать текст страницы</button>
+                </div>
+              </div>
+            </section>
+            
+            <section class="page-block">
+              <h3>Страница 7</h3>
+              <div class="page-grid">
+                <img src="pages/page_07.png" alt="Страница 7" loading="lazy">
+                <div>
+                  <pre class="prompt" id="page-7">Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no 
+dolly, no zoom, 4K (3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. 
+Framing plan is constant across all clips: same medium full-body shot size and same camera distance. 
+Character occupies up to 40% frame and transitions from right position back toward screen-left by about 8-
+10% frame width. Keep clean 12% frame border; no edge particles; black matte ground center only; no 
+reflections. Lighting strictly on character: controlled key + subtle fill, optional cold rim only on 
+silhouette. Front Right #522e2e, Top Left #e5e7eb. No background brightening, haze, beams, bloom, glow. 
+Scene/location: dark theatrical stage, deep black background. Motion pacing smooth. Camera/optics clean 
+sharp. Photorealistic live action cinematic. Timing: single continuous 8-second clip, no cuts. Character: 
+elderly Lev Tolstoy look-alike. Emotion/state: thoughtful and steady. Pose: deliberate step toward screen-
+left, shoulders 15 degrees left, head and gaze remain in audience/camera direction. Movement/gestures: on 
+&quot;о главном&quot; slight right-hand emphasis; on &quot;о совести, о сострадании&quot; compact two-beat hand motion; on 
+&quot;поиске красоты&quot; hands settle. Dialogue (do not split within this clip): &quot;Мы будем говорить о главном — о 
+совести, о сострадании и поиске красоты.&quot; Voice parameters: Type: старец, Emotion: спокойная, Style: 
+conversational, Pace: slow, Pitch: low, Accent/language: русский. Camera: on. No on-screen text or titles. 
+No voiceover narration.
+CLIP 6 (40-48s)
+Финал: «До встречи!» + пауза.
+Копировать
+start keyframe
+двухтактный
+смысловой жест
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+7/8</pre>
+                  <button class="copy-btn" data-copy="page-7">Копировать текст страницы</button>
+                </div>
+              </div>
+            </section>
+            
+            <section class="page-block">
+              <h3>Страница 8</h3>
+              <div class="page-grid">
+                <img src="pages/page_08.png" alt="Страница 8" loading="lazy">
+                <div>
+                  <pre class="prompt" id="page-8">Static wide-angle shot with a 50mm lens, camera fixed at floor level, locked-off, no pan, no tilt, no dolly, 
+no zoom, 4K (3840x2160). Horizon line is set to approximately 15% from the bottom of the frame. Framing plan 
+is constant across all clips: same medium full-body shot size and same camera distance. Character returns to 
+near-center and occupies no more than 40% of frame. Keep clean 12% outer frame border, no distractions. 
+Matte black ground visible only in center; no reflections. Lighting remains controlled and stable: key + 
+subtle fill on character only, optional cold rim reflection; no air-visible light, no background 
+brightening, no haze/beams/bloom/glow. Sources: Front Right #522e2e, Top Left #e5e7eb. Scene/location: dark 
+theatrical stage, deep black background. Motion smooth and minimal. Camera/optics clean and sharp. 
+Photorealistic live action cinematic style. Timing: single continuous 8-second clip, no cuts. Character: 
+elderly Lev Tolstoy look-alike. Emotion/state: calm closure. Pose: neutral frontal stance, balanced weight, 
+still posture. Movement/gestures: small final nod and minimal right-hand release gesture on &quot;До встречи!&quot;, 
+then hold still in silence to end of clip. Dialogue (do not split within this clip): &quot;До встречи!&quot; Voice 
+parameters: Type: старец, Emotion: спокойная, Style: conversational, Pace: slow, Pitch: low, 
+Accent/language: русский. Camera: on. No on-screen text or titles. No voiceover narration.
+Совет: обновляем только этот файл, чтобы всегда брать самый свежий вариант из одного места.
+start keyframe
+финальный
+кивок, фиксация
+14.05.2026, 14:58
+LEV Prompt Copyboard
+file:///C:/Users/Admin/Documents/Playground/outputs/lev_prompts_copyboard.html
+8/8</pre>
+                  <button class="copy-btn" data-copy="page-8">Копировать текст страницы</button>
+                </div>
+              </div>
+            </section>
+            
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const id = btn.getAttribute('data-copy');
+        const el = document.getElementById(id);
+        if (!el) return;
+        try {
+          await navigator.clipboard.writeText(el.textContent || '');
+          const old = btn.textContent;
+          btn.textContent = 'Скопировано';
+          setTimeout(() => btn.textContent = old, 1200);
+        } catch (e) {
+          alert('Не удалось скопировать: ' + e);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
